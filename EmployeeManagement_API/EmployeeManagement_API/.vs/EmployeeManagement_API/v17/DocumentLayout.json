@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Employee Management Project\\EmployeeManagement_Api_React\\EmployeeManagement_API\\EmployeeManagement_API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{524C65DF-487C-4835-ACEC-2DCDC3CD6EB1}|EmployeeManagement_API.csproj|c:\\employee management project\\employeemanagement_api_react\\employeemanagement_api\\employeemanagement_api\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{524C65DF-487C-4835-ACEC-2DCDC3CD6EB1}|EmployeeManagement_API.csproj|solutionrelative:controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{524C65DF-487C-4835-ACEC-2DCDC3CD6EB1}|EmployeeManagement_API.csproj|c:\\employee management project\\employeemanagement_api_react\\employeemanagement_api\\employeemanagement_api\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{524C65DF-487C-4835-ACEC-2DCDC3CD6EB1}|EmployeeManagement_API.csproj|solutionrelative:controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{524C65DF-487C-4835-ACEC-2DCDC3CD6EB1}|EmployeeManagement_API.csproj|c:\\employee management project\\employeemanagement_api_react\\employeemanagement_api\\employeemanagement_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{524C65DF-487C-4835-ACEC-2DCDC3CD6EB1}|EmployeeManagement_API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{524C65DF-487C-4835-ACEC-2DCDC3CD6EB1}|EmployeeManagement_API.csproj|c:\\employee management project\\employeemanagement_api_react\\employeemanagement_api\\employeemanagement_api\\data\\employeemgtcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{524C65DF-487C-4835-ACEC-2DCDC3CD6EB1}|EmployeeManagement_API.csproj|solutionrelative:data\\employeemgtcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{524C65DF-487C-4835-ACEC-2DCDC3CD6EB1}|EmployeeManagement_API.csproj|c:\\employee management project\\employeemanagement_api_react\\employeemanagement_api\\employeemanagement_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{524C65DF-487C-4835-ACEC-2DCDC3CD6EB1}|EmployeeManagement_API.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Employee Management Project\\EmployeeManagement_Api_React\\EmployeeManagement_API\\EmployeeManagement_API\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Employee Management Project\\EmployeeManagement_Api_React\\EmployeeManagement_API\\EmployeeManagement_API\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-11T09:53:54.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Employee Management Project\\EmployeeManagement_Api_React\\EmployeeManagement_API\\EmployeeManagement_API\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Employee Management Project\\EmployeeManagement_Api_React\\EmployeeManagement_API\\EmployeeManagement_API\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAADwvygAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T05:59:59.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Employee Management Project\\EmployeeManagement_Api_React\\EmployeeManagement_API\\EmployeeManagement_API\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Employee Management Project\\EmployeeManagement_Api_React\\EmployeeManagement_API\\EmployeeManagement_API\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Controllers\\EmployeeController.cs",
+              "ViewState": "AQIAAIsAAAAAAAAAAAAwwKkAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T05:59:26.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Employee Management Project\\EmployeeManagement_Api_React\\EmployeeManagement_API\\EmployeeManagement_API\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LoginController.cs",
+              "ToolTip": "C:\\Employee Management Project\\EmployeeManagement_Api_React\\EmployeeManagement_API\\EmployeeManagement_API\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "Controllers\\LoginController.cs",
+              "ViewState": "AQIAAEIAAAAAAAAAAAAYwB4AAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T05:59:01.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeMgtContext.cs",
+              "DocumentMoniker": "C:\\Employee Management Project\\EmployeeManagement_Api_React\\EmployeeManagement_API\\EmployeeManagement_API\\Data\\EmployeeMgtContext.cs",
+              "RelativeDocumentMoniker": "Data\\EmployeeMgtContext.cs",
+              "ToolTip": "C:\\Employee Management Project\\EmployeeManagement_Api_React\\EmployeeManagement_API\\EmployeeManagement_API\\Data\\EmployeeMgtContext.cs",
+              "RelativeToolTip": "Data\\EmployeeMgtContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T05:58:23.882Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
